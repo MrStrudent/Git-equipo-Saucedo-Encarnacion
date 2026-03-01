@@ -1,3 +1,5 @@
+
 contador = 10
 
-print("Contador:", contador)
+print("Valor del contador:", contador)
+
