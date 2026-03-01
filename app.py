@@ -2,6 +2,8 @@
 
 contador = 15
 
-print("Rebase R1")
+
+print("Rebase completo")
+
 
 
